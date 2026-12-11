@@ -1,0 +1,14 @@
+{
+  "small": "gouache-flat",
+  "songs": [
+    {"signature": "klimt-gold", "set": ["klimt-gold", "screenprint-pop", "holo-foil", "disco-facets", "copperplate", "pop-halftone"]},
+    {"signature": "moire-silk", "set": ["moire-silk", "paper-layers", "egg-tempera", "velvet-sheen", "brushed-anodized", "infinity-portholes"]},
+    {"signature": "neon-tube", "set": ["neon-tube", "risograph", "cmyk-rosette", "blacklight-fluor", "led-matrix", "rainbow-mist"]},
+    {"signature": "phosphor-afterglow", "set": ["phosphor-afterglow", "caustic-pool", "crt-phosphor", "bokeh-night", "glitch-bands", "purkinje-moon"]},
+    {"signature": "fauve-colour", "set": ["fauve-colour", "velvet-sheen", "stained-glass", "knitwear", "marquetry", "gem-fire", "dichroic-glass"]},
+    {"signature": "xray-ghost", "set": ["xray-ghost", "tenebrism", "frozen-depths", "sumi-e", "ghost-shadows", "hollow-cast"]},
+    {"signature": "kintsugi", "set": ["kintsugi", "watercolor", "thunderhead", "charcoal-smudge", "crayon-resist", "reverse-rooms"], "extra": ["cumulus-billow", "mammatus-pouch"]},
+    {"signature": "labradorite", "set": ["labradorite", "tech-illustration", "blueprint", "synthwave-grid", "op-art-lines", "thermal-cam"]},
+    {"signature": "star-sapphire", "set": ["star-sapphire", "sky-scatter", "sky-chrome", "aerial-ridges", "crepuscular-dust", "pocket-galaxy", "urushi-landscape"], "extra": ["cumulus-billow"]}
+  ]
+}

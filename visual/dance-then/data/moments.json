@@ -1,0 +1,32 @@
+{
+  "_doc": "Hand-authored, per song. turn: from/to as {bar: n} (bar x 4 beats from beat 0) or {line: 'text prefix'} (that line's first word). small: line prefixes sung in small mode (the vulnerable lines). hero: the self-reliance word (huge, signature shader). dragon: words that dim the light as they are sung. Scenes per stretch live in src/scenes/songN.js.",
+  "songs": [
+    {"turn": {"from": {"bar": 64}, "to": {"bar": 80}},
+     "small": ["I used to dance in the kitchen", "to a song in my head", "Somebody knocked on the door", "I still stop"],
+     "hero": ["mine"], "dragon": ["dragon", "dragons", "wing"]},
+    {"turn": {"from": {"bar": 64}, "to": {"line": "hold your hands to the sky"}},
+     "small": ["My mother wrote my name", "so if I lost it someone"],
+     "hero": ["worth"], "dragon": ["dragon", "dragon's", "hoard"]},
+    {"turn": {"from": {"bar": 72}, "to": {"bar": 80}},
+     "small": ["I leave the window open", "in case it comes back", "What if the best of me"],
+     "hero": ["deserve"], "dragon": ["dragon", "smoke"]},
+    {"turn": {"from": {"bar": 64}, "to": {"bar": 76}},
+     "small": ["I kept the hall light on", "so if they came to look"],
+     "hero": ["trust"], "dragon": ["dragon", "ember"]},
+    {"turn": {"from": {"bar": 88}, "to": {"bar": 100}},
+     "small": ["When I was seven", "Two of them came", "If I wrote it now", "I want to be you"],
+     "hero": ["enough"], "dragon": ["dragons", "claw"]},
+    {"turn": {"from": {"bar": 72}, "to": {"bar": 80}},
+     "small": ["When I was small and the radio", "I held my breath until", "I'm still holding it"],
+     "hero": ["real"], "dragon": ["dragon", "breath"]},
+    {"turn": {"from": {"bar": 64}, "to": {"bar": 76}},
+     "small": ["I looked for you first", "I wanted you to stay"],
+     "hero": ["stand"], "dragon": ["dragon", "nest", "nests"]},
+    {"turn": {"from": {"bar": 104}, "to": {"bar": 118}},
+     "small": ["When I was small I sat", "and held the rail", "not to talk over the end", "He always did"],
+     "hero": ["whole"], "dragon": ["dragon's", "scales"]},
+    {"turn": {"from": {"bar": 72}, "to": {"bar": 84}},
+     "small": ["I slept in my coat", "in case somebody came"],
+     "hero": ["believe"], "dragon": ["dragons", "dragon", "wyrm"]}
+  ]
+}

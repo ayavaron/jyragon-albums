@@ -1,0 +1,17 @@
+{
+  "_doc": "Defaults per song; a song module's `moments` replaces any of these keys. turn: {from, to} as {beat: n}, {bar: n}, {t: seconds} or {line: 'text prefix'}. small: line prefixes sung in small mode (the vulnerable lines). almost: the almost-seeing line(s). hero: the sermon word (huge, signature shader). dragon: words that dim the light as they are sung.",
+  "songs": [
+    {"hero": ["become"], "dragon": ["dragon", "dragons", "roost"]},
+    {"hero": ["proud"], "dragon": ["dragon", "dragons", "talon"]},
+    {"hero": ["true"], "dragon": ["dragon", "dragon's", "maw"]},
+    {"hero": ["free"], "dragon": ["dragon", "dragons", "wingspan"]},
+    {"hero": ["accept"], "dragon": ["dragon", "glint"]},
+    {"hero": ["enough"], "dragon": ["dragon", "familiar"]},
+    {"hero": ["belong"], "dragon": ["dragon", "dragons", "hoard"]},
+    {"hero": ["worthy"], "dragon": ["dragon", "serpent"]},
+    {"hero": ["seen"], "dragon": ["dragon", "dragons", "drake", "drakes"]},
+    {"hero": ["home"], "dragon": ["dragon", "lair"]},
+    {"hero": ["gentle"], "dragon": ["dragon", "perch"]},
+    {"hero": ["forgive"], "dragon": ["dragon", "ouroboros"]}
+  ]
+}

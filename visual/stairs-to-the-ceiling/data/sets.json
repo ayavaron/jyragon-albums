@@ -1,0 +1,19 @@
+{
+  "_doc": "Default shader set per song (a song module's `shaders` overrides its entry). small = the vulnerable lines; almost = the almost-seeing line.",
+  "small": "gouache-flat",
+  "almost": "sky-chrome",
+  "songs": [
+    {"signature": "moire-silk", "set": ["moire-silk", "sky-scatter", "op-art-lines", "aurora-veil", "photoelastic", "crepuscular-dust", "risograph"]},
+    {"signature": "copperplate", "set": ["copperplate", "screenprint-pop", "pop-halftone", "linocut", "brushed-anodized", "velvet-sheen", "klimt-gold"]},
+    {"signature": "kintsugi", "set": ["kintsugi", "blue-willow", "encaustic-wax", "gem-fire", "thermal-cam", "terrazzo", "fresco-plaster"]},
+    {"signature": "holo-foil", "set": ["holo-foil", "paper-layers", "led-matrix", "tech-illustration", "impressionist-light", "pastel-chalk", "dawn-ceramic"]},
+    {"signature": "stained-glass", "set": ["stained-glass", "risograph", "mosaic-tiles", "cmyk-rosette", "tenebrism", "watercolor", "neon-tube"]},
+    {"signature": "nebula-glass", "set": ["nebula-glass", "pocket-galaxy", "bioluminescent", "velvet-sheen", "purkinje-moon", "opal-cel", "ghost-shadows"]},
+    {"signature": "brushed-anodized", "set": ["brushed-anodized", "blueprint", "thermal-cam", "glitch-bands", "crt-phosphor", "hollow-cast", "voxel-relief"]},
+    {"signature": "fauve-colour", "set": ["fauve-colour", "knitwear", "retro-beads", "disco-facets", "ebru-marbling", "cloisonne", "pointillist"]},
+    {"signature": "star-sapphire", "set": ["star-sapphire", "pocket-galaxy", "xray-ghost", "schlieren-plume", "frozen-depths", "labradorite", "prism-dispersion"]},
+    {"signature": "marquetry", "set": ["marquetry", "impossible-weave", "six-face-room", "reverse-rooms", "lattice-beyond", "bottomless-wells", "varini-anamorph", "kinetic-shells"]},
+    {"signature": "aerial-ridges", "set": ["aerial-ridges", "thunderhead", "topo-map", "urushi-landscape", "sumi-e", "purkinje-moon", "oil-impasto"]},
+    {"signature": "portal-vortex", "set": ["portal-vortex", "hollow-rind", "ukiyo-e", "kintsugi", "moire-silk", "stained-glass", "star-sapphire", "marquetry", "droste-tunnel"]}
+  ]
+}

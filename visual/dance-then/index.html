@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dance, Then · Jyragon</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0c0c10; color: #eee; font: 14px/1.4 system-ui, sans-serif; }
+  canvas { display: block; }
+  [hidden] { display: none !important; }
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 18px 14px; display: flex; gap: 12px; align-items: center;
+        background: linear-gradient(transparent, rgba(0,0,0,.55)); transition: opacity .6s; }
+  body.idle #ui, body.idle #tracks, body.idle { cursor: none; }
+  body.idle #ui, body.idle #tracks { opacity: 0; }
+  button { background: rgba(255,255,255,.1); color: #eee; border: 1px solid rgba(255,255,255,.18); border-radius: 6px; padding: 5px 11px; font: inherit; cursor: pointer; }
+  button:hover { background: rgba(255,255,255,.2); }
+  #title { font-weight: 600; min-width: 200px; }
+  #bar { flex: 1; height: 6px; background: rgba(255,255,255,.15); border-radius: 3px; cursor: pointer; }
+  #fill { height: 100%; width: 0; background: #fff; border-radius: 3px; }
+  #time { font-variant-numeric: tabular-nums; min-width: 92px; text-align: right; }
+  #tracks { position: fixed; top: 14px; right: 14px; display: flex; flex-direction: column; gap: 4px; transition: opacity .6s; }
+  #tracks button { text-align: left; background: rgba(0,0,0,.35); }
+  #tracks button.on { background: rgba(255,255,255,.85); color: #111; }
+  #label { position: fixed; top: 14px; left: 14px; background: rgba(0,0,0,.55); padding: 4px 9px; border-radius: 5px; font: 12px ui-monospace, monospace; }
+  #splash { position: fixed; inset: 0; display: grid; place-items: center; background: #0c0c10; z-index: 5; }
+  #splash div { text-align: center; }
+  #splash h1 { font: 900 64px/1 system-ui, sans-serif; letter-spacing: -.02em; margin: 0 0 6px; }
+  #splash p { margin: 0 0 26px; opacity: .7; letter-spacing: .2em; text-transform: uppercase; }
+  #splash button { font-size: 18px; padding: 12px 26px; }
+  #splash small { display: block; margin-top: 22px; opacity: .5; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+<div id="splash"><div>
+  <h1>Dance, Then</h1>
+  <p>Jyragon</p>
+  <button id="start">Play the album</button>
+  <small>Space play/pause · ← → song · , . skip 5 s · F fullscreen · N labels</small>
+</div></div>
+<div id="tracks"></div>
+<div id="label" hidden></div>
+<div id="ui">
+  <button id="prev">⏮</button><button id="play">Play</button><button id="next">⏭</button>
+  <span id="title"></span>
+  <div id="bar"><div id="fill"></div></div>
+  <span id="time"></span>
+  <button id="fs">⛶</button>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
